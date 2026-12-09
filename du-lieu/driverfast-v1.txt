@@ -1,0 +1,10 @@
+# DriverFast v1: các cột Nhóm Khoa học dữ liệu đã dùng (không sửa file này)
+diem_bai_test
+so_vi_pham
+nam_kinh_nghiem
+loai_xe
+gioi_tinh
+tuoi
+hon_nhan
+khu_vuc
+thiet_bi

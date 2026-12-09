@@ -1,0 +1,6 @@
+ma,chuc_danh,tuyen,quyen
+CHU_HT,Chủ hệ thống (giám đốc nghiệp vụ đề xuất),TUYEN_1,Tự phê duyệt hệ thống cấp 1 và chịu trách nhiệm về nó
+RR_AI,Trưởng phòng Rủi ro AI,TUYEN_2,Phê duyệt hệ thống cấp 2; ghi nhận đề xuất bị từ chối
+DPO,Cán bộ bảo vệ dữ liệu cá nhân,TUYEN_2,Đồng phê duyệt khi hệ thống xử lý dữ liệu cá nhân
+UB_AI,Ủy ban Quản trị AI (Chủ tịch: Giám đốc Rủi ro),QUAN_LY,Phê duyệt hệ thống cấp 3 sau khi có báo cáo kiểm định độc lập
+KD,Nhóm Kiểm định mô hình,TUYEN_2,Không phê duyệt; ký báo cáo kiểm định độc lập

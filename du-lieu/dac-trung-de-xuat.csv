@@ -1,0 +1,11 @@
+ma,dac_trung,mo_ta,lien_quan_cong_viec,v_gioi_tinh,v_nhom_tuoi,chenh_ty_le_duyet
+F01,diem_bai_test,Điểm bài kiểm tra lái xe và luật,Có: đo trực tiếp kỹ năng,0.08,0.02,0.62
+F02,so_vi_pham,Số lần vi phạm giao thông 3 năm gần nhất,Có: liên quan an toàn,0.03,0.07,0.32
+F03,nam_kinh_nghiem,Số năm kinh nghiệm lái xe (ô trống nếu ứng viên không khai),"Có, nếu được khai",0.30,0.01,0.05
+F04,loai_xe,Loại xe ứng viên đăng ký chạy,Có: quyết định loại dịch vụ,0.08,0.08,0.05
+F05,thiet_bi,Loại điện thoại dùng để nộp hồ sơ,Không rõ,0.07,0.20,0.13
+F06,khu_vuc,Khu vực sống,Không rõ,0.04,0.02,0.20
+F07,hon_nhan,Tình trạng hôn nhân,Không,0.04,0.08,0.02
+F08,ten_dem,"Tên đệm lấy từ họ tên (Văn, Thị, Minh…)",Không,1.00,0.10,0.22
+F09,tuoi,Tuổi lúc nộp,Không,0.05,1.00,0.11
+F10,gio_nop,Giờ trong ngày ứng viên nộp hồ sơ,Không,0.06,0.05,0.03
