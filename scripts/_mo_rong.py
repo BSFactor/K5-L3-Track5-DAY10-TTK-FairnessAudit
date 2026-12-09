@@ -1,4 +1,4 @@
-"""Hàm dùng chung cho Lab 10+ (kiểm định mở rộng). Chỉ thư viện chuẩn; mọi phép ngẫu nhiên đều cố định hạt giống để chấm lại được."""
+"""Hàm dùng chung cho Lab 10 Phần B (kiểm định mở rộng). Chỉ thư viện chuẩn; mọi phép ngẫu nhiên đều cố định hạt giống để chấm lại được."""
 import json
 import random
 

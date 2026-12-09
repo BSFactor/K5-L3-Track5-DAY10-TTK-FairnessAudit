@@ -1,4 +1,4 @@
-# Tờ trả lời Lab 10+
+# Tờ trả lời Lab 10 · Phần B
 
 > Thay mỗi `…` bằng câu trả lời. Giữ nguyên phần chữ trước dấu `:` vì máy chấm đọc theo nhãn. Số lấy từ `ket-qua/`, hai chữ số thập phân.
 

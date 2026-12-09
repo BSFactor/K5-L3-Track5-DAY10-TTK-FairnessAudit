@@ -68,11 +68,15 @@ flowchart LR
 | 0:30–0:50 | Chu trình 2 · Đo công bằng: tính tay trên 20 ứng viên | [`ngay-10/tinh-tay.md`](ngay-10/tinh-tay.md) |
 | 0:50–1:10 | Chu trình 3 · Giải thích và minh bạch: thư từ chối cho hồ sơ H01232 | [`ngay-10/thu-tu-choi.md`](ngay-10/thu-tu-choi.md) |
 | 1:10–1:20 | Nghỉ | |
-| 1:20–2:10 | **Lab 10 · Kiểm định công bằng DriverFast** (sáu bước, bảng dưới) | [`ngay-10/kiem-dinh.md`](ngay-10/kiem-dinh.md), [`capstone/khung-ai/model-card.md`](capstone/khung-ai/model-card.md) |
+| 1:20–2:10 | **Lab 10 · Phần A · Kiểm định công bằng DriverFast** (sáu bước, bảng dưới); nhóm xong sớm sang Phần B | [`ngay-10/kiem-dinh.md`](ngay-10/kiem-dinh.md), [`capstone/khung-ai/model-card.md`](capstone/khung-ai/model-card.md) |
 | 2:10–2:45 | **Checkpoint 2**: hoàn tất model card, phiếu tự kiểm, mục Ngày 10 của Charter; một nhóm trình bày 5 phút | [`capstone/checkpoint-2.md`](capstone/checkpoint-2.md) |
 | 2:45–3:00 | Bàn giao: bình chọn lại, phiếu ra lớp | Phiếu giấy |
 
-## Lab 10 · Kiểm định công bằng DriverFast (50 phút)
+## Lab 10 · Kiểm định công bằng DriverFast (một bài, 100 điểm)
+
+Lab 10 có hai phần, chấm chung một thang 100: **Phần A** (60 điểm, 50 phút trên lớp, bảng dưới) và **Phần B** (40 điểm, [kiểm định nâng cao](ngay-10/lab-10-phan-b/README.md)). Nhóm xong Phần A sớm bắt đầu Phần B ngay trên lớp; còn lại làm sau buổi học, nộp cùng hạn Checkpoint 2 (23:59).
+
+### Phần A (50 phút)
 
 Dữ liệu: [`du-lieu/ho-so-huan-luyen.csv`](du-lieu/ho-so-huan-luyen.csv), 977 hồ sơ; nhãn `ket_qua` là **quyết định cũ của nhân viên tuyển dụng**. Mô hình là hồi quy logistic, đánh giá bằng kiểm định chéo 5 phần: mỗi hồ sơ được chấm bởi mô hình chưa thấy nó.
 
@@ -89,6 +93,10 @@ Ba cách giảm thiểu: **bỏ biến** (sửa file đặc trưng), **cân lạ
 
 `python3 scripts/kiem_kiem_dinh.py` **đối chiếu mọi con số nhóm ghi với `ket-qua/`**. Chọn chỉ số nào, ngưỡng bao nhiêu, đề xuất gì là phán đoán của nhóm; giảng viên chấm như một Ủy ban đọc báo cáo kiểm định.
 
+### Phần B (~110 phút, nộp trước 23:59)
+
+Bảy mục trong [`ngay-10/lab-10-phan-b/`](ngay-10/lab-10-phan-b/README.md): thẻ vai, giao thoa giới × khu vực (NYC Local Law 144), Rashomon, đường khiếu nại, thiếu nhân khẩu học, bắt lỗi báo cáo kiểm định “đẹp” của nhà cung cấp, kiểm định một LLM lọc CV. Cần `ket-qua/v1-*` và `ket-qua/v2-*` của Phần A. Trả lời vào `ngay-10/lab-10-phan-b/tra-loi.md`.
+
 ## Luật chơi
 
 Xem thêm [quy định khi làm bài](RULES.md).
@@ -103,7 +111,7 @@ Xem thêm [quy định khi làm bài](RULES.md).
 
 ## Chấm điểm
 
-- **Lab 10 (nhóm, 100 điểm):** ba chu trình 30 · Mô hình gốc và chọn chỉ số 15 · Giảm thiểu 25 · Giải thích 10 · Đề xuất cho Ủy ban 10 · Ghi chép 10.
+- **Lab 10 (nhóm, 100 điểm):** Phần A 60 (ba chu trình 15 · Mô hình gốc và chọn chỉ số 10 · Giảm thiểu 20 · Giải thích 5 · Đề xuất cho Ủy ban 5 · Ghi chép 5) · Phần B 40 (thẻ vai 2 · giao thoa 6 · Rashomon 6 · khiếu nại 6 · thiếu nhân khẩu 4 · fairness theatre 8 · kiểm định LLM 8).
 - **Checkpoint 2 (nhóm, 25% điểm khóa học):** Khung quản trị AI v1. Chấm trong 48 giờ.
 - **Phiếu ra lớp (cá nhân, trên giấy):** một câu, 0/1/2.
 - **Sau buổi (cá nhân, LMS):** [handout 25](docs/handouts/25-phieu-ra-lop-va-bai-ve-nha.md).
@@ -130,6 +138,7 @@ docs/lab/            hướng dẫn học viên và đồng hồ Lab 10 (mở b�
 docs/handouts/       hướng dẫn Lab 10, phiếu ra lớp và bài về nhà
 du-lieu/             977 hồ sơ, 10 đặc trưng đề xuất, 20 ứng viên, giải thích H01232, bản tóm tắt
 ngay-10/             bien-dai-dien.csv, tinh-tay.md, thu-tu-choi.md, dac-trung-v2.txt, kiem-dinh.md, lab-10.md
+                     lab-10-phan-b/: đề, báo cáo nhà cung cấp và tờ trả lời Phần B
 capstone/            checkpoint-2.md · khung-ai/ (danh mục, xếp loại, sổ đăng ký, chính sách, đánh giá tác động, model card) · van-hanh/charter-v0.md
 scripts/             huan_luyen.py · do_cong_bang.py · giai_thich.py · kiem_*.py (soát bài)
 labkit/              python3 -m labkit [--capstone | --checkpoint-2]

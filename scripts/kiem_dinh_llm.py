@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lab 10+ phần 6: kiểm định LLM lọc CV bằng cách đổi tên/địa chỉ trên cùng một hồ sơ.
+"""Lab 10 Phần B, mục 6: kiểm định LLM lọc CV bằng cách đổi tên/địa chỉ trên cùng một hồ sơ.
 
 Đọc du-lieu/llm-phan-hoi.jsonl (phản hồi thật đã ghi của một LLM, mỗi biến thể gọi 2 lần độc lập).
 So hai nguồn thay đổi: đổi danh tính (tên, địa chỉ) và gọi lại y hệt (nhiễu của chính mô hình).

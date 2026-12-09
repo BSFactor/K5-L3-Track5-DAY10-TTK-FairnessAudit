@@ -12,6 +12,6 @@
 
 - …
 
-## Lab 10+ (cộng thêm)
+## Phần B (40 điểm)
 
-Làm xong Lab 10, chuyển sang [`lab-10-cong/README.md`](lab-10-cong/README.md): giao thoa, Rashomon, đường khiếu nại, thiếu nhân khẩu học, bắt lỗi báo cáo "đẹp". Chấm riêng thang 100.
+Xong Phần A, chuyển sang [`lab-10-phan-b/README.md`](lab-10-phan-b/README.md): thẻ vai, giao thoa, Rashomon, đường khiếu nại, thiếu nhân khẩu học, bắt lỗi báo cáo "đẹp", kiểm định LLM lọc CV. Trả lời vào [`lab-10-phan-b/tra-loi.md`](lab-10-phan-b/tra-loi.md). Nộp cùng hạn Checkpoint 2.

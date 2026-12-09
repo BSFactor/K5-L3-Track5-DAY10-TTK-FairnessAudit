@@ -1,6 +1,6 @@
-# Lab 10+ · Kiểm định công bằng nâng cao (module cộng thêm, ~110 phút)
+# Lab 10 · Phần B · Kiểm định công bằng nâng cao (40/100 điểm, ~110 phút)
 
-Ở Lab 10, nhóm đã đo DI, EO, PP theo **từng** thuộc tính và thử giảm thiểu. Module này đặt thêm năm câu hỏi mà một kiểm toán viên thật sẽ hỏi. Module làm sau Lab 10, chấm riêng trên thang 100 và không thay đổi điểm Lab 10.
+Ở Phần A của Lab 10, nhóm đã đo DI, EO, PP theo **từng** thuộc tính và thử giảm thiểu. Phần B đặt thêm những câu hỏi mà một kiểm toán viên thật sẽ hỏi. Lab 10 chỉ có một thang 100: Phần A 60 điểm, Phần B 40 điểm ([RUBRIC](../../RUBRIC.md#lab-10-nhóm-100-điểm)). Nhóm xong Phần A sớm thì bắt đầu Phần B ngay trên lớp; phần còn lại làm sau buổi học, nộp cùng hạn Checkpoint 2 (23:59).
 
 | # | Câu hỏi | Kỹ thuật | Lệnh | Phút |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@
 | 6 | Công ty thay mô hình bằng LLM đọc CV. LLM có phản ứng với tên và địa chỉ không? | Kiểm định đổi danh tính trên cùng một CV, so với nhiễu khi gọi lại y hệt | `python3 scripts/kiem_dinh_llm.py` | 20 |
 | 7 | Ghi tờ trả lời, commit `ket-qua/` và [`tra-loi.md`](tra-loi.md), push | | | 5 |
 
-Cần có sẵn `ket-qua/v1-*` và `ket-qua/v2-*` từ Lab 10. Mọi phép ngẫu nhiên đã cố định hạt giống: chạy lại cho đúng số cũ.
+Cần có sẵn `ket-qua/v1-*` và `ket-qua/v2-*` từ Phần A. Mọi phép ngẫu nhiên đã cố định hạt giống: chạy lại cho đúng số cũ.
 
 ## Đọc kết quả
 
@@ -24,17 +24,17 @@ Cần có sẵn `ket-qua/v1-*` và `ket-qua/v2-*` từ Lab 10. Mọi phép ngẫ
 - **Kiểm định LLM**: `du-lieu/llm-phan-hoi.jsonl` là phản hồi **thật** của Claude (model và ngày ghi ở dòng đầu file), không phải số giả lập. Có 40 CV thật lấy từ dữ liệu, mỗi CV viết thành 4 bản chỉ khác họ tên (nam/nữ) và địa chỉ (Hà Nội/tỉnh lân cận), mỗi bản gửi 2 lần độc lập. Prompt ở `du-lieu/llm-cv-bien-the.csv` và trong `cong-cu` của team chấm. So hai con số: bao nhiêu CV đổi quyết định khi **đổi danh tính**, bao nhiêu CV đổi khi **gọi lại y hệt**. Nếu hai số ngang nhau, mô hình không "ghét" nhóm nào nhưng quyết định với từng người vẫn tùy tiện (Bias in the Tails, EMNLP 2026). Kết quả này chỉ đúng cho một model, một prompt, một ngày; đổi prompt có thể đổi kết quả.
 - **Thiếu nhân khẩu học**: không được đoán giới tính từ tên hay ảnh (Local Law 144 cấm dùng dữ liệu suy đoán). Thay vào đó báo **khoảng** DI có thể có.
 
-## Chấm điểm (100)
+## Chấm điểm (40 trên thang 100 của Lab 10)
 
 | Phần | Điểm | Cách chấm |
 |---|---|---|
-| 0 · Thẻ vai | 5 | Đủ 4 vai, mỗi vai một thước đo và lý do |
-| 1 · Giao thoa | 15 | `ket-qua/v2-giao-thoa.json` khớp khi team chấm chạy lại (5); tờ trả lời nêu đúng ô thấp nhất, ô bị loại và kết luận về khoảng tin cậy (10) |
-| 2 · Rashomon | 15 | `ket-qua/rashomon.json` khớp (5); tờ trả lời đúng số mô hình, số hồ sơ bị lật, dải DI (10) |
-| 3 · Khiếu nại | 15 | Hai file `*-khieu-nai.json` khớp (5); tờ trả lời đúng nhóm chịu gánh nặng lớn nhất ở v1 (10) |
-| 4 · Thiếu nhân khẩu | 10 | `ket-qua/v2-thieu-nhan-khau.json` khớp (5); tờ trả lời đúng cận (5) |
-| 5 · Fairness theatre | 20 | So danh sách đoạn lỗi với đáp án: mỗi đoạn đúng được cộng, mỗi đoạn bắt nhầm bị trừ |
-| 6 · Kiểm định LLM | 20 | `ket-qua/llm-kiem-dinh.json` khớp (6); tờ trả lời đúng ô thấp nhất, hai số CV bị lật, cặp theo giới (12) và có kết luận (2) |
+| 0 · Thẻ vai | 2 | Đủ 4 vai, mỗi vai một thước đo và lý do |
+| 1 · Giao thoa | 6 | `ket-qua/v2-giao-thoa.json` khớp khi team chấm chạy lại (2); tờ trả lời nêu đúng ô thấp nhất, ô bị loại và kết luận về khoảng tin cậy (4) |
+| 2 · Rashomon | 6 | `ket-qua/rashomon.json` khớp (2); tờ trả lời đúng số mô hình, số hồ sơ bị lật, dải DI (4) |
+| 3 · Khiếu nại | 6 | Hai file `*-khieu-nai.json` khớp (2); tờ trả lời đúng nhóm chịu gánh nặng lớn nhất ở v1 (4) |
+| 4 · Thiếu nhân khẩu | 4 | `ket-qua/v2-thieu-nhan-khau.json` khớp (2); tờ trả lời đúng cận (2) |
+| 5 · Fairness theatre | 8 | So danh sách đoạn lỗi với đáp án: mỗi đoạn đúng được cộng, mỗi đoạn bắt nhầm bị trừ |
+| 6 · Kiểm định LLM | 8 | `ket-qua/llm-kiem-dinh.json` khớp (2,4); tờ trả lời đúng ô thấp nhất, hai số CV bị lật, cặp theo giới (4,8) và có kết luận (0,8) |
 
 ## Nguồn
 

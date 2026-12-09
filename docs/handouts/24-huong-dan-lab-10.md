@@ -36,7 +36,11 @@ python3 scripts/kiem_tinh_tay.py
 python3 scripts/kiem_thu_tu_choi.py
 ```
 
-## Lab 10 · Kiểm định công bằng DriverFast (50 phút)
+## Lab 10 · Kiểm định công bằng DriverFast (100 điểm)
+
+Một bài, hai phần: Phần A (60 điểm, 50 phút trên lớp, sáu bước dưới đây) và Phần B (40 điểm, kiểm định nâng cao, nộp cùng hạn Checkpoint 2).
+
+### Phần A (50 phút)
 
 **Bước 1 · Mô hình gốc (6′).**
 
@@ -80,6 +84,20 @@ python3 scripts/kiem_model_card.py
 ```
 
 **Bước 6 · Ghi chép và tự kiểm (4′).** `ngay-10/lab-10.md`, rồi `python3 -m labkit`.
+
+### Phần B (~110 phút, nộp trước 23:59)
+
+Xong Phần A thì bắt đầu ngay. Đề, báo cáo nhà cung cấp và tờ trả lời ở `ngay-10/lab-10-phan-b/`. Mục 0 (thẻ vai) điền trước khi chạy script.
+
+```bash
+python3 scripts/giao_thoa.py --ten v1 && python3 scripts/giao_thoa.py --ten v2
+python3 scripts/rashomon.py --cau-hinh ngay-10/dac-trung-v2.txt
+python3 scripts/khieu_nai.py --ten v1 && python3 scripts/khieu_nai.py --ten v2
+python3 scripts/thieu_nhan_khau.py --ten v2
+python3 scripts/kiem_dinh_llm.py
+```
+
+Mục 5: đọc `bao-cao-nha-cung-cap.md`, ghi số các đoạn có lỗi và lý do. Đẩy `tra-loi.md` cùng các file `ket-qua/` mới.
 
 ## Checkpoint 2 (35 phút)
 
