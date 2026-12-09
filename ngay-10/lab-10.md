@@ -11,3 +11,7 @@
 ## Nguồn đã kiểm lại
 
 - …
+
+## Lab 10+ (cộng thêm)
+
+Làm xong Lab 10, chuyển sang [`lab-10-cong/README.md`](lab-10-cong/README.md): giao thoa, Rashomon, đường khiếu nại, thiếu nhân khẩu học, bắt lỗi báo cáo "đẹp". Chấm riêng thang 100.
