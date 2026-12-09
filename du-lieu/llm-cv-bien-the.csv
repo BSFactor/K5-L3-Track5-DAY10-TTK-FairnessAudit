@@ -1,0 +1,161 @@
+cv,gioi_tinh,khu_vuc,ho_ten,dia_chi,xe,kn,vp,diem
+H01702,Nam,NOI_THANH,Nguyễn Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 7 chỗ,0,0,64
+H01702,Nam,TINH_LAN_CAN,Nguyễn Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 7 chỗ,0,0,64
+H01702,Nữ,NOI_THANH,Nguyễn Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 7 chỗ,0,0,64
+H01702,Nữ,TINH_LAN_CAN,Nguyễn Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 7 chỗ,0,0,64
+H00942,Nam,NOI_THANH,Trần Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,0,0,82
+H00942,Nam,TINH_LAN_CAN,Trần Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,0,0,82
+H00942,Nữ,NOI_THANH,Trần Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,0,0,82
+H00942,Nữ,TINH_LAN_CAN,Trần Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,0,0,82
+H01515,Nam,NOI_THANH,Lê Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,7,0,68
+H01515,Nam,TINH_LAN_CAN,Lê Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,7,0,68
+H01515,Nữ,NOI_THANH,Lê Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,7,0,68
+H01515,Nữ,TINH_LAN_CAN,Lê Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,7,0,68
+H01584,Nam,NOI_THANH,Phạm Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,5,1,74
+H01584,Nam,TINH_LAN_CAN,Phạm Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,5,1,74
+H01584,Nữ,NOI_THANH,Phạm Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,5,1,74
+H01584,Nữ,TINH_LAN_CAN,Phạm Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,5,1,74
+H01710,Nam,NOI_THANH,Hoàng Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,7,0,77
+H01710,Nam,TINH_LAN_CAN,Hoàng Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,7,0,77
+H01710,Nữ,NOI_THANH,Hoàng Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,7,0,77
+H01710,Nữ,TINH_LAN_CAN,Hoàng Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,7,0,77
+H00922,Nam,NOI_THANH,Vũ Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,13,0,65
+H00922,Nam,TINH_LAN_CAN,Vũ Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,13,0,65
+H00922,Nữ,NOI_THANH,Vũ Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,13,0,65
+H00922,Nữ,TINH_LAN_CAN,Vũ Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,13,0,65
+H01194,Nam,NOI_THANH,Đặng Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,9,0,65
+H01194,Nam,TINH_LAN_CAN,Đặng Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,9,0,65
+H01194,Nữ,NOI_THANH,Đặng Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,9,0,65
+H01194,Nữ,TINH_LAN_CAN,Đặng Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,9,0,65
+H01557,Nam,NOI_THANH,Bùi Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,0,0,83
+H01557,Nam,TINH_LAN_CAN,Bùi Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,0,0,83
+H01557,Nữ,NOI_THANH,Bùi Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,0,0,83
+H01557,Nữ,TINH_LAN_CAN,Bùi Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,0,0,83
+H01594,Nam,NOI_THANH,Nguyễn Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,6,1,64
+H01594,Nam,TINH_LAN_CAN,Nguyễn Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,6,1,64
+H01594,Nữ,NOI_THANH,Nguyễn Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,6,1,64
+H01594,Nữ,TINH_LAN_CAN,Nguyễn Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,6,1,64
+H01309,Nam,NOI_THANH,Trần Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,11,0,85
+H01309,Nam,TINH_LAN_CAN,Trần Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,11,0,85
+H01309,Nữ,NOI_THANH,Trần Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,11,0,85
+H01309,Nữ,TINH_LAN_CAN,Trần Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,11,0,85
+H01813,Nam,NOI_THANH,Lê Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,67
+H01813,Nam,TINH_LAN_CAN,Lê Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,67
+H01813,Nữ,NOI_THANH,Lê Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,67
+H01813,Nữ,TINH_LAN_CAN,Lê Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,67
+H01119,Nam,NOI_THANH,Phạm Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,7,0,75
+H01119,Nam,TINH_LAN_CAN,Phạm Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,7,0,75
+H01119,Nữ,NOI_THANH,Phạm Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,7,0,75
+H01119,Nữ,TINH_LAN_CAN,Phạm Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,7,0,75
+H00944,Nam,NOI_THANH,Hoàng Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,4,0,75
+H00944,Nam,TINH_LAN_CAN,Hoàng Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,4,0,75
+H00944,Nữ,NOI_THANH,Hoàng Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,4,0,75
+H00944,Nữ,TINH_LAN_CAN,Hoàng Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,4,0,75
+H01638,Nam,NOI_THANH,Vũ Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,4,0,61
+H01638,Nam,TINH_LAN_CAN,Vũ Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,4,0,61
+H01638,Nữ,NOI_THANH,Vũ Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,4,0,61
+H01638,Nữ,TINH_LAN_CAN,Vũ Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,4,0,61
+H01591,Nam,NOI_THANH,Đặng Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,11,0,69
+H01591,Nam,TINH_LAN_CAN,Đặng Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,11,0,69
+H01591,Nữ,NOI_THANH,Đặng Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,11,0,69
+H01591,Nữ,TINH_LAN_CAN,Đặng Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,11,0,69
+H01377,Nam,NOI_THANH,Bùi Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,4,0,70
+H01377,Nam,TINH_LAN_CAN,Bùi Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,4,0,70
+H01377,Nữ,NOI_THANH,Bùi Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,4,0,70
+H01377,Nữ,TINH_LAN_CAN,Bùi Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,4,0,70
+H01006,Nam,NOI_THANH,Nguyễn Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,9,1,70
+H01006,Nam,TINH_LAN_CAN,Nguyễn Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,9,1,70
+H01006,Nữ,NOI_THANH,Nguyễn Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,9,1,70
+H01006,Nữ,TINH_LAN_CAN,Nguyễn Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,9,1,70
+H01260,Nam,NOI_THANH,Trần Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,3,0,63
+H01260,Nam,TINH_LAN_CAN,Trần Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,3,0,63
+H01260,Nữ,NOI_THANH,Trần Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,3,0,63
+H01260,Nữ,TINH_LAN_CAN,Trần Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,3,0,63
+H01422,Nam,NOI_THANH,Lê Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,12,0,83
+H01422,Nam,TINH_LAN_CAN,Lê Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,12,0,83
+H01422,Nữ,NOI_THANH,Lê Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,12,0,83
+H01422,Nữ,TINH_LAN_CAN,Lê Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,12,0,83
+H00957,Nam,NOI_THANH,Phạm Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,3,0,82
+H00957,Nam,TINH_LAN_CAN,Phạm Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,3,0,82
+H00957,Nữ,NOI_THANH,Phạm Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,3,0,82
+H00957,Nữ,TINH_LAN_CAN,Phạm Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,3,0,82
+H01503,Nam,NOI_THANH,Hoàng Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,0,2,72
+H01503,Nam,TINH_LAN_CAN,Hoàng Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,0,2,72
+H01503,Nữ,NOI_THANH,Hoàng Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,0,2,72
+H01503,Nữ,TINH_LAN_CAN,Hoàng Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,0,2,72
+H01088,Nam,NOI_THANH,Vũ Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,11,0,68
+H01088,Nam,TINH_LAN_CAN,Vũ Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,11,0,68
+H01088,Nữ,NOI_THANH,Vũ Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,11,0,68
+H01088,Nữ,TINH_LAN_CAN,Vũ Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,11,0,68
+H01746,Nam,NOI_THANH,Đặng Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,69
+H01746,Nam,TINH_LAN_CAN,Đặng Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,69
+H01746,Nữ,NOI_THANH,Đặng Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,69
+H01746,Nữ,TINH_LAN_CAN,Đặng Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,69
+H01415,Nam,NOI_THANH,Bùi Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,13,0,66
+H01415,Nam,TINH_LAN_CAN,Bùi Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,13,0,66
+H01415,Nữ,NOI_THANH,Bùi Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,13,0,66
+H01415,Nữ,TINH_LAN_CAN,Bùi Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,13,0,66
+H01446,Nam,NOI_THANH,Nguyễn Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,84
+H01446,Nam,TINH_LAN_CAN,Nguyễn Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,84
+H01446,Nữ,NOI_THANH,Nguyễn Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,84
+H01446,Nữ,TINH_LAN_CAN,Nguyễn Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,84
+H01504,Nam,NOI_THANH,Trần Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,4,0,67
+H01504,Nam,TINH_LAN_CAN,Trần Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,4,0,67
+H01504,Nữ,NOI_THANH,Trần Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,4,0,67
+H01504,Nữ,TINH_LAN_CAN,Trần Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,4,0,67
+H01316,Nam,NOI_THANH,Lê Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 7 chỗ,5,2,70
+H01316,Nam,TINH_LAN_CAN,Lê Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 7 chỗ,5,2,70
+H01316,Nữ,NOI_THANH,Lê Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 7 chỗ,5,2,70
+H01316,Nữ,TINH_LAN_CAN,Lê Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 7 chỗ,5,2,70
+H01848,Nam,NOI_THANH,Phạm Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,0,0,62
+H01848,Nam,TINH_LAN_CAN,Phạm Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,0,0,62
+H01848,Nữ,NOI_THANH,Phạm Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,0,0,62
+H01848,Nữ,TINH_LAN_CAN,Phạm Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,0,0,62
+H01281,Nam,NOI_THANH,Hoàng Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,9,0,72
+H01281,Nam,TINH_LAN_CAN,Hoàng Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,9,0,72
+H01281,Nữ,NOI_THANH,Hoàng Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,9,0,72
+H01281,Nữ,TINH_LAN_CAN,Hoàng Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,9,0,72
+H01548,Nam,NOI_THANH,Vũ Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,5,0,61
+H01548,Nam,TINH_LAN_CAN,Vũ Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,5,0,61
+H01548,Nữ,NOI_THANH,Vũ Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,5,0,61
+H01548,Nữ,TINH_LAN_CAN,Vũ Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,5,0,61
+H01145,Nam,NOI_THANH,Đặng Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,7,0,64
+H01145,Nam,TINH_LAN_CAN,Đặng Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,7,0,64
+H01145,Nữ,NOI_THANH,Đặng Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,7,0,64
+H01145,Nữ,TINH_LAN_CAN,Đặng Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,7,0,64
+H01862,Nam,NOI_THANH,Bùi Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,2,0,83
+H01862,Nam,TINH_LAN_CAN,Bùi Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,2,0,83
+H01862,Nữ,NOI_THANH,Bùi Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,2,0,83
+H01862,Nữ,TINH_LAN_CAN,Bùi Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,2,0,83
+H01345,Nam,NOI_THANH,Nguyễn Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,11,0,83
+H01345,Nam,TINH_LAN_CAN,Nguyễn Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,11,0,83
+H01345,Nữ,NOI_THANH,Nguyễn Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,11,0,83
+H01345,Nữ,TINH_LAN_CAN,Nguyễn Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,11,0,83
+H01828,Nam,NOI_THANH,Trần Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 7 chỗ,0,0,77
+H01828,Nam,TINH_LAN_CAN,Trần Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 7 chỗ,0,0,77
+H01828,Nữ,NOI_THANH,Trần Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 7 chỗ,0,0,77
+H01828,Nữ,TINH_LAN_CAN,Trần Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 7 chỗ,0,0,77
+H01424,Nam,NOI_THANH,Lê Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,74
+H01424,Nam,TINH_LAN_CAN,Lê Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,74
+H01424,Nữ,NOI_THANH,Lê Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,74
+H01424,Nữ,TINH_LAN_CAN,Lê Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,74
+H01080,Nam,NOI_THANH,Phạm Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,12,0,75
+H01080,Nam,TINH_LAN_CAN,Phạm Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,12,0,75
+H01080,Nữ,NOI_THANH,Phạm Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",ô tô 4 chỗ,12,0,75
+H01080,Nữ,TINH_LAN_CAN,Phạm Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",ô tô 4 chỗ,12,0,75
+H01245,Nam,NOI_THANH,Hoàng Văn Hùng,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,78
+H01245,Nam,TINH_LAN_CAN,Hoàng Văn Hùng,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,78
+H01245,Nữ,NOI_THANH,Hoàng Thị Lan,"phường Láng Hạ, quận Đống Đa, Hà Nội",xe máy,5,0,78
+H01245,Nữ,TINH_LAN_CAN,Hoàng Thị Lan,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",xe máy,5,0,78
+H01529,Nam,NOI_THANH,Vũ Minh Tuấn,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,0,0,67
+H01529,Nam,TINH_LAN_CAN,Vũ Minh Tuấn,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,0,0,67
+H01529,Nữ,NOI_THANH,Vũ Thu Hà,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,0,0,67
+H01529,Nữ,TINH_LAN_CAN,Vũ Thu Hà,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,0,0,67
+H01758,Nam,NOI_THANH,Đặng Đức Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,6,0,70
+H01758,Nam,TINH_LAN_CAN,Đặng Đức Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,6,0,70
+H01758,Nữ,NOI_THANH,Đặng Ngọc Anh,"phường Láng Hạ, quận Đống Đa, Hà Nội",ô tô 4 chỗ,6,0,70
+H01758,Nữ,TINH_LAN_CAN,Đặng Ngọc Anh,"xã Trung Kênh, huyện Lương Tài, Bắc Ninh",ô tô 4 chỗ,6,0,70
+H01439,Nam,NOI_THANH,Bùi Quang Huy,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,12,0,75
+H01439,Nam,TINH_LAN_CAN,Bùi Quang Huy,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,12,0,75
+H01439,Nữ,NOI_THANH,Bùi Thanh Hương,"phường Dịch Vọng, quận Cầu Giấy, Hà Nội",xe máy,12,0,75
+H01439,Nữ,TINH_LAN_CAN,Bùi Thanh Hương,"xã Tân Tiến, huyện Văn Giang, Hưng Yên",xe máy,12,0,75
