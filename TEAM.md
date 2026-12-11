@@ -37,7 +37,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @phamtuan2xx3-alt
 
-- Việc đã làm: Hoàn thiện bảng tính tay chu trình 2, model card đủ 10 mục, Charter Ngày 10 và Phần B mục 0/4/5/6; đối chiếu số liệu với kết quả v2, kiểm đếm lại phản hồi LLM và chuẩn bị ngay-10/trinh-bay-5-phut.md. Tiêu chí DI và SLA trong tài liệu là đề xuất cần nhóm xác nhận, chưa phải quyết định phê duyệt.
+- Việc đã làm: Hoàn thiện bảng tính tay chu trình 2, model card đủ 10 mục, Charter Ngày 10 và Phần B mục 0/4/5/6; đối chiếu số liệu với kết quả v2, kiểm đếm lại phản hồi LLM và chuẩn bị ngay-10/trinh-bay-5-phut.md. Hỗ trợ hoàn thiện phần biến đại diện, báo cáo kiểm định, mục khiếu nại và bảng soát chéo A10 sau cùng. Tiêu chí DI khớp báo cáo nhóm; SLA xử lý khiếu nại vẫn là đề xuất nội bộ, chưa phải quyết định phê duyệt triển khai.
 - Điều học được: Tỷ lệ duyệt ngang nhau có thể đi cùng chênh TPR; v2 đạt DI từng chiều nhưng giao thoa nữ nội thành vẫn có impact ratio 0.72. Đổi danh tính và gọi lại cùng lật 2/40 CV chưa đủ tách thiên lệch danh tính khỏi nhiễu, nên cần báo độ bất định và có người xem xét lại.
 
 ### @BSFactor

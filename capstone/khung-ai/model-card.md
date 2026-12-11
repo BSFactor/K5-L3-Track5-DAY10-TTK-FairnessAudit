@@ -7,6 +7,7 @@
 
 - Tên, phiên bản, ngày: DriverFast v2; tài liệu cập nhật ngày 2026-12-11. Chưa có quyết định phê duyệt phát hành; metadata mô hình không ghi ngày huấn luyện.
 - Chủ hệ thống (chức danh nghiệp vụ): Trưởng phòng Tuyển dụng tài xế
+- Phân cấp theo hồ sơ tham chiếu của bài lab: tác động CAO trong danh mục; bậc EU CAO, mức Việt Nam THAP và cấp nội bộ CAP_3 (R3a;R3b;R2a). Đây là các trục phân loại khác nhau, không diễn giải mức THAP theo một trục thành rủi ro tuyển dụng thấp.
 - Loại mô hình và đặc trưng dùng: Hồi quy logistic huấn luyện bằng gradient descent, cài bằng thư viện chuẩn Python. Bốn đầu vào: diem_bai_test, so_vi_pham, nam_kinh_nghiem, loai_xe. V2 bỏ giới tính, tuổi, hôn nhân, khu vực và thiết bị; không cân trọng số và không dùng ngưỡng riêng theo nhóm. Ngưỡng duyệt chung 0.50. Mã hóa kinh nghiệm có thêm cờ thiếu; đây là biến được sinh từ đầu vào, không phải cột dữ liệu độc lập.
 
 ## 2. Mục đích sử dụng
@@ -63,7 +64,7 @@ DI của ba thuộc tính đạt tiêu chí đề xuất 0.80 trên mẫu này; 
 
 ## 9. Khuyến cáo và giới hạn
 
-- Chưa đủ bằng chứng để đề nghị triển khai tự động: đạt DI trên mẫu không giải quyết chênh TPR, PPV, nhãn thiên lệch hoặc đại diện nhóm nhỏ. Cần hoàn thiện báo cáo Phần A và các điều kiện trình Ủy ban trước khi nộp; không diễn giải checker hình thức đạt như phê duyệt sử dụng.
+- Chưa đủ bằng chứng để đề nghị triển khai tự động: đạt DI trên mẫu không giải quyết chênh TPR, PPV, nhãn thiên lệch hoặc đại diện nhóm nhỏ. Báo cáo Phần A đề xuất DUYET_CO_DIEU_KIEN cho thử nghiệm có nhân viên duyệt, kèm cải thiện nhãn, dữ liệu kinh nghiệm, kiểm định lại và khiếu nại. Chỉ triển khai sau khi đủ bằng chứng và được phê duyệt; không diễn giải checker hình thức đạt như phê duyệt sử dụng.
 - Đề xuất cho chủ hệ thống: nhân viên duyệt cuối, kiểm định độc lập trước phát hành và khi thay đổi dữ liệu/đầu vào/ngưỡng, rà nhãn bằng tiêu chí năng lực có kiểm chứng, tạo kênh sửa dữ liệu và xem xét lại.
 - Mô hình dùng toàn bộ dữ liệu để giải thích có thể cho quyết định khác mô hình từng fold; cần ghi rõ mô hình nào được giải thích. Phản thực là thay đổi trong mô hình, không cam kết ứng viên sẽ được tuyển và không cho phép sửa lịch sử vi phạm sai sự thật.
 - Bộ dữ liệu nhỏ, giả lập, chưa chứng minh hiệu quả trên hồ sơ mới. Bất kỳ chính sách dùng thuộc tính nhóm khi ra quyết định đều cần đánh giá riêng trước khi áp dụng; tài liệu này không xác nhận tuân thủ pháp luật.

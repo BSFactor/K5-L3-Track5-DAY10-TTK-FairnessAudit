@@ -58,6 +58,8 @@
 - **Lộ trình bắt buộc cho hệ thống `CAP_3` hiện hữu chưa kiểm định độc lập:** Đối với các hệ thống `CAP_3` đã vận hành trước khi bộ máy kiểm định đi vào hoạt động (`A05` Phát hiện cuốc xe gian lận, `A08` SafeScore, `A10` DriverFast, `A11` FaceCheck đang ở trạng thái `CHUA` kiểm định độc lập), chủ hệ thống phải phối hợp `KD` hoàn tất hồ sơ bổ sung và kiểm định độc lập theo hai đợt: xong `A05` và `A10` chậm nhất tháng **2027-03**, xong `A08` và `A11` chậm nhất tháng **2027-06** (trước mọi kế hoạch mở rộng sang Ba Lan và trước hạn Phụ lục III EU `2027-12`). Hệ thống quá hạn chưa đạt kiểm định phải chuyển sang chế độ con người duyệt 100% hoặc `TAM_DUNG`.
 - **Quản lý ngoại lệ:** Tuyệt đối không cấp ngoại lệ cho các sử dụng bị cấm (`CAM`). Mọi ngoại lệ tạm thời về tiến độ bằng chứng với `CAP_3` chỉ do `UB_AI` phê duyệt (với `CAP_2` do `CRO` và `GC` đồng ký), thời hạn tối đa 90 ngày kèm biện pháp kiểm soát bù đắp và ghi nhận vào sổ đăng ký; chủ hệ thống không có quyền tự ký chấp nhận rủi ro trên hệ thống của mình.
 
+- **Cập nhật Ngày 10, tháng 2026-12:** A10 đã có kiểm định lab, model card và đề xuất có điều kiện; sổ ghi `CHO_PHE_DUYET`, không còn ghi `CHUA`. Kiểm định lab không thay thế chữ ký độc lập và biên bản phê duyệt. Lộ trình bổ sung bằng chứng A10 trước 2027-03 vẫn giữ. A05/A08/A11 vẫn chưa kiểm định; với A05, `UB_AI` phải chỉ định người phản biện độc lập với chủ hệ thống thuộc Phòng Quản lý rủi ro, không cho cùng người vận hành tự xác nhận kết quả kiểm định.
+
 ## 9. Chủ sở hữu chính sách
 
 - **Chủ sở hữu văn bản:** Trưởng phòng Rủi ro AI (chịu sự giám sát của Giám đốc Rủi ro — `CRO`).

@@ -33,11 +33,13 @@
 | Cho tác hại | Biện pháp | Người chịu trách nhiệm |
 |---|---|---|
 | Loại nhầm ứng viên do nhãn cũ và biến đại diện | Gỡ các biến nhạy cảm và biến đại diện (`khu_vuc`, `thiet_bi`, `tuoi`, `gioi_tinh`, `hon_nhan`) khỏi mô hình; đo công bằng trước khi phát hành sao cho `DI >= 0,80` | Trưởng phòng Tuyển dụng tài xế |
-| Phân biệt đối xử gián tiếp và thiếu hồ sơ EU | Tách riêng thuộc tính nhạy cảm sang nhánh kiểm định (Cramér's V < 0,20); làm đủ hồ sơ kỹ thuật, đánh giá sự phù hợp (Điều 43) và cử đại diện EU (Điều 22) trước khi bán ở Berlin | Trưởng phòng Tuyển dụng tài xế (phối hợp Pháp chế) |
-| Ứng viên không biết lý do rớt và hướng khắc phục | Gửi thư từ chối nêu 2 lý do chính bằng lời thường (không nhắc tuổi, giới tính, quê quán, điện thoại) kèm điều kiện để đạt, đồng thời cho nhân viên tuyển dụng rà lại trong 24 giờ khi có khiếu nại | Trưởng phòng Tuyển dụng tài xế |
+| Phân biệt đối xử gián tiếp và thiếu hồ sơ EU | Tách thuộc tính phục vụ kiểm định khỏi đầu vào quyết định, phân quyền truy cập; Cramér's V chỉ hỗ trợ rà proxy và không tự chứng minh công bằng. Pháp chế rà phạm vi nghĩa vụ và hồ sơ trước khi mở thị trường mới; chủ hệ thống chặn phát hành khi chưa đủ bằng chứng | Trưởng phòng Tuyển dụng tài xế (phối hợp Pháp chế) |
+| Ứng viên không biết lý do rớt và hướng khắc phục | Gửi lý do đúng với hồ sơ bằng lời thường, không bịa lý do thay cho proxy không phù hợp; nhân viên xem xét lại, đề xuất xác nhận khiếu nại trong 2 ngày làm việc và trả lời trong 5 ngày làm việc, công bố kênh và chuyển cấp trước triển khai | Trưởng phòng Tuyển dụng tài xế |
 
 ## 6. Rủi ro còn lại và đề xuất
 
-- Rủi ro còn lại sau biện pháp: Mức vừa — ngay cả khi bỏ biến đại diện, nhóm từ 50 tuổi trở lên chỉ có 40 hồ sơ nên tỷ lệ duyệt dễ dao động ngẫu nhiên, và độ chính xác đo trên nhãn cũ có thể giảm nhẹ.
+- Rủi ro còn lại sau biện pháp: V2 đạt DI giới 0.91, tuổi 0.95 và khu vực 0.99 nhưng EO tuổi tăng lên 0.16, PP khu vực lên 0.21; giao thoa nữ nội thành n=55 có impact ratio 0.72 với KTC [0.45, 1.06]. Nhóm từ 50 tuổi chỉ n=40; nhãn tuyển dụng cũ chưa đo năng lực thật. Chưa đủ để kết luận không còn bất lợi hoặc cho phép tự động từ chối.
 - Đề xuất: CHAP_NHAN_CO_DIEU_KIEN
 - Điều kiện hoặc lý do: Chỉ cho chạy tiếp khi đáp ứng đủ 4 điểm: (1) dùng bộ đặc trưng mới đã bỏ biến đại diện và đạt `DI >= 0,80` trên các nhóm đủ mẫu; (2) nhân viên tuyển dụng duyệt tay toàn bộ hồ sơ bị đề xuất loại và gửi thư giải thích đúng mẫu; (3) Nhóm Kiểm định mô hình ký báo cáo kiểm định độc lập (`EV-KD`, `EV-CB`) trước 2027-03 để Ủy ban Quản trị AI và DPO duyệt; (4) hoàn tất hồ sơ kỹ thuật, đánh giá sự phù hợp và đại diện EU trước hạn 2/12/2027 cho hợp đồng Berlin.
+
+Kết quả kiểm định lab đã cập nhật tháng 2026-12; A10 được ghi CHO_PHE_DUYET trong sổ. Các mốc và phân cấp pháp lý phía trên kế thừa hồ sơ Ngày 9, cần Pháp chế xác nhận trước sử dụng thực tế; báo cáo lab và đề xuất có điều kiện không thay biên bản phê duyệt hoặc chứng nhận tuân thủ.

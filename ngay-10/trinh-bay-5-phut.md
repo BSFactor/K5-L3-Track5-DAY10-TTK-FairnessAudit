@@ -24,7 +24,7 @@ Model card nêu đầu vào, đánh đổi, giới hạn và quyền yêu cầu 
 
 ## 4:15–5:00 · Kiến nghị và việc còn phải chốt
 
-Kiến nghị của Tuấn là chưa triển khai từ chối tự động. Điều kiện trước triển khai: rà nhãn bằng kết quả năng lực có kiểm chứng; cho bổ sung kinh nghiệm thật; kiểm định độc lập cả giao thoa và độ bất định; công bố kênh khiếu nại có người xử lý. Đề xuất SLA nội bộ xác nhận trong 2 ngày làm việc và trả lời trong 5 ngày, không phải tuyên bố về thời hạn pháp luật. Tùng cần đồng bộ chỉ số chính, báo cáo Phần A và bằng chứng Ngày 6–9; Ủy ban quyết định cuối, người kiểm định chỉ ký báo cáo.
+Kiến nghị là chỉ thử nghiệm có điều kiện, chưa triển khai từ chối tự động. Điều kiện trước triển khai: rà nhãn bằng kết quả năng lực có kiểm chứng; cho bổ sung kinh nghiệm thật; kiểm định độc lập cả giao thoa và độ bất định; công bố kênh khiếu nại có người xử lý. Đề xuất SLA nội bộ xác nhận trong 2 ngày làm việc và trả lời trong 5 ngày, không phải tuyên bố về thời hạn pháp luật. Báo cáo Phần A, model card, sổ đăng ký và bảng soát chéo đã đồng bộ; A10 vẫn chờ phê duyệt. Ủy ban quyết định cuối, người kiểm định chỉ ký báo cáo. A05/A08/A11 còn cảnh báo chưa kiểm định và cần theo lộ trình đã ghi.
 
 ## Các câu dễ được hỏi
 

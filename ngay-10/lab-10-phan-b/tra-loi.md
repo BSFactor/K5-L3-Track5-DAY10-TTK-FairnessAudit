@@ -31,9 +31,9 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 3 · Đường khiếu nại
 
-- Ở v1, nhóm khu vực phải thêm nhiều điểm nhất: …
-- Số điểm trung bình nhóm đó phải thêm: …
-- Ở v2 khoảng cách đó thay đổi thế nào, và vì sao vẫn còn dù v2 không dùng cột khu vực: …
+- Ở v1, nhóm khu vực phải thêm nhiều điểm nhất: TINH_LAN_CAN (132 hồ sơ bị mô hình toàn bộ từ chối).
+- Số điểm trung bình nhóm đó phải thêm: 13.42 điểm; so với NGOAI_THANH 8.21 và NOI_THANH 8.33.
+- Ở v2 khoảng cách đó thay đổi thế nào, và vì sao vẫn còn dù v2 không dùng cột khu vực: TINH_LAN_CAN còn 88 hồ sơ bị từ chối, phải thêm trung bình 9.94 điểm, giảm 3.48 điểm; NGOAI_THANH 9.16 (n=159 bị từ chối) và NOI_THANH 8.65 (n=191 bị từ chối). Chênh lớn nhất giữa ba nhóm giảm từ 5.21 xuống 1.29 điểm. Phân bố điểm kiểm tra, vi phạm, kinh nghiệm và cơ chế thiếu vẫn có thể khác theo khu vực nên bỏ cột không bảo đảm cùng gánh nặng. Các trung bình tính trên người có đường tăng điểm, với tập người bị từ chối thay đổi giữa hai bản, không phải tác động nhân quả trên cùng một nhóm cố định. Cả ba nhóm ở hai bản đều không có hồ sơ thuộc loại không thể đạt dù 100 điểm. Script dùng mô hình huấn luyện toàn bộ, khác đánh giá ngoài fold; việc thử khai 3 năm chỉ minh họa, không được hướng dẫn khai sai kinh nghiệm.
 
 ## 4 · Thiếu nhân khẩu học
 
