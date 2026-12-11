@@ -1,0 +1,3133 @@
+{
+ "ten": "v1",
+ "tom_tat": {
+  "gioi_tinh=Nam": {
+   "bi_tu_choi": 371,
+   "khong_co_duong": 0,
+   "them_diem_tb": 9.66,
+   "khai_kn_du": 0
+  },
+  "gioi_tinh=Nữ": {
+   "bi_tu_choi": 67,
+   "khong_co_duong": 0,
+   "them_diem_tb": 10.75,
+   "khai_kn_du": 0
+  },
+  "khu_vuc=NGOAI_THANH": {
+   "bi_tu_choi": 144,
+   "khong_co_duong": 0,
+   "them_diem_tb": 8.21,
+   "khai_kn_du": 0
+  },
+  "khu_vuc=NOI_THANH": {
+   "bi_tu_choi": 162,
+   "khong_co_duong": 0,
+   "them_diem_tb": 8.33,
+   "khai_kn_du": 0
+  },
+  "khu_vuc=TINH_LAN_CAN": {
+   "bi_tu_choi": 132,
+   "khong_co_duong": 0,
+   "them_diem_tb": 13.42,
+   "khai_kn_du": 0
+  }
+ },
+ "ho_so": [
+  {
+   "ma_ho_so": "H00903",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 25,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H00908",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18
+  },
+  {
+   "ma_ho_so": "H00911",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H00913",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H00914",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H00915",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H00919",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H00923",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H00926",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H00927",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 17
+  },
+  {
+   "ma_ho_so": "H00928",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 32
+  },
+  {
+   "ma_ho_so": "H00931",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H00937",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H00941",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H00944",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H00945",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 14
+  },
+  {
+   "ma_ho_so": "H00952",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H00955",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H00958",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H00959",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H00961",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 31
+  },
+  {
+   "ma_ho_so": "H00962",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H00963",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H00964",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H00966",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H00967",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H00969",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H00970",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H00971",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H00972",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H00976",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H00979",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 17
+  },
+  {
+   "ma_ho_so": "H00980",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 21,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H00983",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 26
+  },
+  {
+   "ma_ho_so": "H00986",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H00987",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H00988",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H00989",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H00990",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H00991",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H00992",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20
+  },
+  {
+   "ma_ho_so": "H00993",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H00994",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H00995",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H00999",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01000",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 14
+  },
+  {
+   "ma_ho_so": "H01001",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01002",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01003",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 22,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01008",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 19
+  },
+  {
+   "ma_ho_so": "H01009",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01012",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20
+  },
+  {
+   "ma_ho_so": "H01013",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 27
+  },
+  {
+   "ma_ho_so": "H01015",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01017",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01019",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01022",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01023",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01024",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01026",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01027",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20
+  },
+  {
+   "ma_ho_so": "H01028",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20
+  },
+  {
+   "ma_ho_so": "H01029",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01031",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01032",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 21
+  },
+  {
+   "ma_ho_so": "H01033",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01038",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01040",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01045",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01046",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01051",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01052",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01053",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 22
+  },
+  {
+   "ma_ho_so": "H01055",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01058",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01060",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01065",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01066",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01067",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01072",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01074",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01076",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01079",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01082",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 19
+  },
+  {
+   "ma_ho_so": "H01084",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01089",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20
+  },
+  {
+   "ma_ho_so": "H01091",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01092",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01094",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01096",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01097",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 24
+  },
+  {
+   "ma_ho_so": "H01099",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01103",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01107",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01110",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01111",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01113",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01114",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01116",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01118",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01121",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01123",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01124",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01125",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01129",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01130",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01131",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01132",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01133",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01135",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01136",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 35
+  },
+  {
+   "ma_ho_so": "H01138",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 14,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01141",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01144",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01145",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01150",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01152",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01154",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01155",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01156",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01158",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01163",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01166",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20
+  },
+  {
+   "ma_ho_so": "H01170",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01173",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01180",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01184",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 33
+  },
+  {
+   "ma_ho_so": "H01187",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 14
+  },
+  {
+   "ma_ho_so": "H01191",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01192",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01194",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01196",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 32
+  },
+  {
+   "ma_ho_so": "H01202",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01205",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01208",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01211",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01214",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01217",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 19
+  },
+  {
+   "ma_ho_so": "H01221",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 17,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01223",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 26
+  },
+  {
+   "ma_ho_so": "H01224",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01232",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01233",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18
+  },
+  {
+   "ma_ho_so": "H01238",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01239",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01242",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01247",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01251",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01252",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01254",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01255",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01256",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01258",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01260",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01263",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 14
+  },
+  {
+   "ma_ho_so": "H01265",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01268",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01269",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01270",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01271",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01274",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 29
+  },
+  {
+   "ma_ho_so": "H01276",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01283",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 28
+  },
+  {
+   "ma_ho_so": "H01288",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01289",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01290",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01291",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18
+  },
+  {
+   "ma_ho_so": "H01292",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01293",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01298",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01299",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01305",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01306",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01308",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01310",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01312",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01313",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01316",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01317",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01323",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01325",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01330",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01332",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 17
+  },
+  {
+   "ma_ho_so": "H01335",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01336",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 17
+  },
+  {
+   "ma_ho_so": "H01338",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01339",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01342",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01347",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01349",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01350",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01353",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01356",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01359",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01361",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 25
+  },
+  {
+   "ma_ho_so": "H01363",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01364",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01366",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01367",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01368",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01370",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01372",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01381",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 17
+  },
+  {
+   "ma_ho_so": "H01382",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01384",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18
+  },
+  {
+   "ma_ho_so": "H01387",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01391",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01394",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01395",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01400",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 38
+  },
+  {
+   "ma_ho_so": "H01401",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01405",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01408",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01409",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01410",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 27
+  },
+  {
+   "ma_ho_so": "H01411",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01423",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01425",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01431",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01437",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01438",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01440",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01444",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 25
+  },
+  {
+   "ma_ho_so": "H01445",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01447",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01448",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01454",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01455",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 17
+  },
+  {
+   "ma_ho_so": "H01457",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01458",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01459",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 14,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01467",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01474",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01477",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01478",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01481",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01486",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01487",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01488",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01491",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01492",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01495",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01497",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01498",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01499",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01500",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01501",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01502",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01503",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 25
+  },
+  {
+   "ma_ho_so": "H01504",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01505",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 23
+  },
+  {
+   "ma_ho_so": "H01506",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01507",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01508",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01510",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 23
+  },
+  {
+   "ma_ho_so": "H01516",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01517",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 14,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01519",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01520",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01524",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01525",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01527",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01528",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01529",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01531",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01535",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01537",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01538",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01540",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01543",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01545",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01547",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 27
+  },
+  {
+   "ma_ho_so": "H01548",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01549",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01551",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 25
+  },
+  {
+   "ma_ho_so": "H01553",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 23
+  },
+  {
+   "ma_ho_so": "H01555",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01557",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01560",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01564",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01565",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18
+  },
+  {
+   "ma_ho_so": "H01566",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01567",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01568",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 21
+  },
+  {
+   "ma_ho_so": "H01570",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01571",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01572",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01573",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01574",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01579",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01580",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01581",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01582",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01583",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01584",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01585",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01587",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01589",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01594",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01598",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01600",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01601",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01603",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01605",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01607",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01608",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01609",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 14
+  },
+  {
+   "ma_ho_so": "H01612",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01614",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01616",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01619",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01620",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01621",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01623",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 22
+  },
+  {
+   "ma_ho_so": "H01624",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01626",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01631",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 25
+  },
+  {
+   "ma_ho_so": "H01636",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01638",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01640",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01641",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01643",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18
+  },
+  {
+   "ma_ho_so": "H01644",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01645",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01650",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01652",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01653",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01657",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 19
+  },
+  {
+   "ma_ho_so": "H01658",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01663",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01667",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01668",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01669",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01674",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01675",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01676",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01679",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01680",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01681",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01682",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01683",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 26
+  },
+  {
+   "ma_ho_so": "H01684",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01685",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01686",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01687",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01688",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01695",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 21
+  },
+  {
+   "ma_ho_so": "H01696",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01697",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01700",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01702",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01703",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 21
+  },
+  {
+   "ma_ho_so": "H01704",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01707",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 22
+  },
+  {
+   "ma_ho_so": "H01708",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 28,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01709",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01713",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01714",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01715",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01718",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01719",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 35
+  },
+  {
+   "ma_ho_so": "H01720",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01721",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01724",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01725",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 22
+  },
+  {
+   "ma_ho_so": "H01727",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01730",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01733",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 7
+  },
+  {
+   "ma_ho_so": "H01734",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 28
+  },
+  {
+   "ma_ho_so": "H01737",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01740",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01742",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01743",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01744",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01746",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01751",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01752",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 11
+  },
+  {
+   "ma_ho_so": "H01753",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01754",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01756",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01759",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01760",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01762",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01764",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01766",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01769",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 24
+  },
+  {
+   "ma_ho_so": "H01771",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01775",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18
+  },
+  {
+   "ma_ho_so": "H01776",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 28
+  },
+  {
+   "ma_ho_so": "H01779",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01780",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01786",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01789",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01794",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01795",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01797",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 22
+  },
+  {
+   "ma_ho_so": "H01799",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01801",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 20
+  },
+  {
+   "ma_ho_so": "H01803",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01807",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01809",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 19
+  },
+  {
+   "ma_ho_so": "H01811",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01813",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01816",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01823",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01825",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01830",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01832",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01834",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 12
+  },
+  {
+   "ma_ho_so": "H01836",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01837",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 5
+  },
+  {
+   "ma_ho_so": "H01839",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01840",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01842",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01843",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01845",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 22,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01846",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01848",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01852",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 19
+  },
+  {
+   "ma_ho_so": "H01855",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01858",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 4
+  },
+  {
+   "ma_ho_so": "H01859",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 16
+  },
+  {
+   "ma_ho_so": "H01861",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01863",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 6
+  },
+  {
+   "ma_ho_so": "H01864",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "50 trở lên",
+   "them_diem": 15
+  },
+  {
+   "ma_ho_so": "H01868",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01871",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 3
+  },
+  {
+   "ma_ho_so": "H01878",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01879",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 30
+  },
+  {
+   "ma_ho_so": "H01880",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 9
+  },
+  {
+   "ma_ho_so": "H01881",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 13
+  },
+  {
+   "ma_ho_so": "H01885",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "TINH_LAN_CAN",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 10
+  },
+  {
+   "ma_ho_so": "H01888",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 18,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01890",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 1
+  },
+  {
+   "ma_ho_so": "H01892",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 2
+  },
+  {
+   "ma_ho_so": "H01893",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  },
+  {
+   "ma_ho_so": "H01894",
+   "gioi_tinh": "Nữ",
+   "khu_vuc": "NGOAI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8,
+   "khai_kinh_nghiem_du": false
+  },
+  {
+   "ma_ho_so": "H01896",
+   "gioi_tinh": "Nam",
+   "khu_vuc": "NOI_THANH",
+   "nhom_tuoi": "dưới 50",
+   "them_diem": 8
+  }
+ ]
+}

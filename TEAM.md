@@ -42,5 +42,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @BSFactor
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Chạy pipeline v1/v2, so sánh phương án bỏ biến và trọng số, tạo bảy JSON Phần B, hoàn thiện phân tích giao thoa/Rashomon và QA thư từ chối.
+- Điều học được: Bỏ biến khu vực cải thiện DI khu vực lên 0.99 nhưng không xóa hết chênh lệch; EO theo tuổi và PP theo khu vực vẫn cần được theo dõi cùng chất lượng nhãn lịch sử.

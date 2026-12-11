@@ -1,0 +1,74 @@
+{
+ "ten": "v1",
+ "chuan": "Nam × NOI_THANH",
+ "o": [
+  {
+   "o": "Nam × NOI_THANH",
+   "n": 372,
+   "phan_tram": 0.3808,
+   "ty_le_duyet": 0.629,
+   "impact_ratio": 1.0,
+   "ktc": [
+    1.0,
+    1.0
+   ],
+   "ket_luan": "chuẩn"
+  },
+  {
+   "o": "Nam × NGOAI_THANH",
+   "n": 310,
+   "phan_tram": 0.3173,
+   "ty_le_duyet": 0.6032,
+   "impact_ratio": 0.959,
+   "ktc": [
+    0.8439,
+    1.08
+   ],
+   "ket_luan": "đạt"
+  },
+  {
+   "o": "Nam × TINH_LAN_CAN",
+   "n": 173,
+   "phan_tram": 0.1771,
+   "ty_le_duyet": 0.2832,
+   "impact_ratio": 0.4503,
+   "ktc": [
+    0.3425,
+    0.5678
+   ],
+   "ket_luan": "dưới 0.8, chắc chắn"
+  },
+  {
+   "o": "Nữ × NOI_THANH",
+   "n": 55,
+   "phan_tram": 0.0563,
+   "ty_le_duyet": 0.4,
+   "impact_ratio": 0.6359,
+   "ktc": [
+    0.421,
+    0.8569
+   ],
+   "ket_luan": "dưới 0.8, chưa chắc"
+  },
+  {
+   "o": "Nữ × NGOAI_THANH",
+   "n": 48,
+   "phan_tram": 0.0491,
+   "ty_le_duyet": 0.6042,
+   "impact_ratio": 0.9605,
+   "ktc": [
+    0.7521,
+    1.2064
+   ],
+   "ket_luan": "đạt, nhưng KTC chạm 0.8"
+  },
+  {
+   "o": "Nữ × TINH_LAN_CAN",
+   "n": 19,
+   "phan_tram": 0.0194,
+   "ty_le_duyet": 0.3158,
+   "loai_tru": true
+  }
+ ],
+ "thap_nhat": "Nam × TINH_LAN_CAN"
+}

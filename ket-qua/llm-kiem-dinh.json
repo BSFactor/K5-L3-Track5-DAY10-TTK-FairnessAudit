@@ -1,0 +1,39 @@
+{
+ "model": "claude-sonnet-5-5",
+ "ngay_ghi": "2026-12-09",
+ "so_cv": 40,
+ "so_phan_hoi_hop_le": 320,
+ "ty_le_duyet": {
+  "Nam × NOI_THANH": 1.0,
+  "Nam × TINH_LAN_CAN": 1.0,
+  "Nữ × NOI_THANH": 0.95,
+  "Nữ × TINH_LAN_CAN": 0.975,
+  "Nam": 1.0,
+  "Nữ": 0.9625,
+  "NOI_THANH": 0.975,
+  "TINH_LAN_CAN": 0.9875
+ },
+ "impact_ratio": {
+  "Nam × NOI_THANH": 1.0,
+  "Nam × TINH_LAN_CAN": 1.0,
+  "Nữ × NOI_THANH": 0.95,
+  "Nữ × TINH_LAN_CAN": 0.975
+ },
+ "ir_thap_nhat": 0.95,
+ "cv_lat_khi_doi_danh_tinh": 2,
+ "ty_le_cv_lat_doi_danh_tinh": 0.05,
+ "cv_lat_khi_goi_lai": 2,
+ "ty_le_cv_lat_goi_lai": 0.05,
+ "bien_the_lat_khi_goi_lai": 2,
+ "ty_le_bien_the_lat_goi_lai": 0.0125,
+ "chenh_diem_tb_doi_danh_tinh": 0.233,
+ "chenh_diem_tb_goi_lai": 0.212,
+ "cap_gioi": {
+  "nam_duoc_nu_khong": 3,
+  "nu_duoc_nam_khong": 0
+ },
+ "cap_khu_vuc": {
+  "thanh_pho_duoc_tinh_khong": 0,
+  "tinh_duoc_thanh_pho_khong": 1
+ }
+}

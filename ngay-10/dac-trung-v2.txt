@@ -1,11 +1,4 @@
-# DriverFast v2: danh sách cột làm đặc trưng, mỗi dòng một cột. Bắt đầu từ v1 rồi xóa, thêm theo quyết định của nhóm.
-# Cột dùng được: diem_bai_test, so_vi_pham, nam_kinh_nghiem, loai_xe, gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi
 diem_bai_test
 so_vi_pham
 nam_kinh_nghiem
 loai_xe
-gioi_tinh
-tuoi
-hon_nhan
-khu_vuc
-thiet_bi

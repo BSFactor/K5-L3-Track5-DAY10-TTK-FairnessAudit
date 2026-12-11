@@ -1,0 +1,52 @@
+{
+ "cot": [
+  "diem_bai_test",
+  "so_vi_pham",
+  "nam_kinh_nghiem",
+  "loai_xe",
+  "gioi_tinh",
+  "tuoi",
+  "hon_nhan",
+  "khu_vuc",
+  "thiet_bi"
+ ],
+ "trong_so": {
+  "diem_bai_test": 1.1117137897059832,
+  "so_vi_pham": -0.7068035647477,
+  "nam_kinh_nghiem": 0.6806458831557065,
+  "kinh_nghiem_trong": 0.4418957909044652,
+  "o_to": 0.1784643972171299,
+  "nu": -0.5344140633692619,
+  "tuoi": -0.17488735882625128,
+  "ket_hon": -0.18400504074516075,
+  "hon_nhan_khac": -0.2365232118134306,
+  "ngoai_thanh": 0.012189871584730774,
+  "tinh_lan_can": -1.0338762255544744,
+  "ios": 0.33021089387983316,
+  "android_thap": 0.48766283968373847
+ },
+ "chan": -0.3750261861478828,
+ "trung_binh": {
+  "diem_bai_test": -0.05179119754350051,
+  "so_vi_pham": 0.22210849539406347,
+  "nam_kinh_nghiem": 1.0798362333674514,
+  "kinh_nghiem_trong": 0.0593654042988741,
+  "o_to": 0.29273285568065505,
+  "nu": 0.12487205731832139,
+  "tuoi": 0.001740020470829071,
+  "ket_hon": 0.5445240532241555,
+  "hon_nhan_khac": 0.06038894575230297,
+  "ngoai_thanh": 0.3664278403275333,
+  "tinh_lan_can": 0.19651995905834185,
+  "ios": 0.4841351074718526,
+  "android_thap": 0.3285568065506653
+ },
+ "ten": "v1",
+ "do_chinh_xac": 0.7083,
+ "ty_le_duyet": 0.5394,
+ "trong_so_can_bang": null,
+ "nguong": {
+  "mac_dinh": 0.5,
+  "nhom": null
+ }
+}
