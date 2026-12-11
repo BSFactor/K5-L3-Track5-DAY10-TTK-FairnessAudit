@@ -123,7 +123,7 @@ Chi tiết: **[`RUBRIC.md`](RUBRIC.md)**.
 Nhóm làm trên **một fork chung** (tên theo mẫu `K5-L3-Track5-DAY10-TenNhom-FairnessAudit`), đẩy lên nhánh `main`, mỗi thành viên nộp **link fork** trên LMS. Trước khi đẩy:
 
 ```bash
-python3 -m labkit                  # mốc cuối Lab 10
+python3 -m labkit                  # tự kiểm Phần A
 python3 -m labkit --checkpoint-2   # toàn bộ gói Checkpoint 2
 ```
 
