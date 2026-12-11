@@ -99,7 +99,13 @@ Nguồn pháp lý cho phần Ngày 6: [Luật 91/2025/QH15](https://datafiles.ch
 
 ## Công bằng và minh bạch của mô hình
 
-Điền ở Ngày 10.
+Nội dung dưới đây là đề xuất Ngày 10 của Tuấn, chưa thay thế phê duyệt chính sách của nhóm hoặc Ủy ban.
+
+- Chỉ số công bằng chính và ngưỡng: Tuấn đề xuất DI >= 0.80 để sàng lọc chênh cơ hội tuyển dụng vì nhãn quyết định cũ có thể thiên lệch, kèm kiểm tra TPR/FPR/PPV, giao thoa và độ bất định. Đề xuất này được ghi sau khi có v2, không phải bằng chứng nhóm đã chọn trước khi thử giảm thiểu; Tùng cần chốt và đồng bộ mục 2 ngay-10/kiem-dinh.md trước khi nộp. Không áp dụng máy móc cùng một chỉ số cho mọi hệ thống tuyển dụng, thưởng và khóa tài khoản, không coi đạt ngưỡng là đủ để kết luận tuân thủ pháp luật.
+- Thuộc tính đo: giới tính, nhóm tuổi và khu vực; thêm giao thoa giới × khu vực, n và độ bất định. du-lieu/ho-so-huan-luyen.csv và ket-qua/ trong lab là dữ liệu giả lập. Với dữ liệu thật, đề xuất kho kiểm định có phân quyền và nhật ký truy cập, chỉ nhóm Kiểm định cùng DPO được xem dữ liệu nhạy cảm cần thiết; không công khai dữ liệu cá nhân hoặc suy đoán giới tính từ tên.
+- Nhóm Kiểm định độc lập chạy trước phát hành, khi đổi dữ liệu/đặc trưng/ngưỡng và đề xuất rà định kỳ hàng tháng trong giai đoạn thử nghiệm. Báo cáo gửi Giám đốc Rủi ro và Ủy ban Quản trị AI; chủ hệ thống giải trình và khắc phục, không tự ký phê duyệt. Bằng chứng: ket-qua/v2-cong-bang.md, ket-qua/v2-giao-thoa.md và ngay-10/kiem-dinh.md (Tùng đang phụ trách hoàn thiện). V2 đạt DI từng chiều nhưng còn EO tuổi 0.16 và giao thoa nữ nội thành có tỷ số 0.72; phải ghi cả tín hiệu bất lợi này khi trình Ủy ban.
+- Thư từ chối do nhân viên tuyển dụng viết từ lý do đã kiểm tra, không bịa lý do thay thế proxy không phù hợp. Đề xuất tiếp nhận khiếu nại qua bộ phận tuyển dụng, xác nhận trong 2 ngày làm việc và trả lời sau rà soát bởi người trong 5 ngày làm việc; đây là SLA nội bộ đề xuất, không phải thời hạn pháp luật. Chủ hệ thống phải công bố địa chỉ liên hệ, người phụ trách và luồng chuyển cấp trước triển khai.
+- Model card tại capstone/khung-ai/model-card.md thuộc trách nhiệm Trưởng phòng Tuyển dụng tài xế; Tuấn biên soạn bản lab, nhóm Kiểm định đối chiếu số liệu. Cập nhật khi đổi phiên bản, dữ liệu, chỉ số, ngưỡng, mục đích hoặc phát hiện sai lệch; chỉ phát hành sau khi khớp kết quả kiểm định và ghi nhận giới hạn.
 
 > Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >

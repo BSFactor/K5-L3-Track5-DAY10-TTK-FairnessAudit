@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @phamtuan2xx3-alt
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thiện bảng tính tay chu trình 2, model card đủ 10 mục, Charter Ngày 10 và Phần B mục 0/4/5/6; đối chiếu số liệu với kết quả v2, kiểm đếm lại phản hồi LLM và chuẩn bị ngay-10/trinh-bay-5-phut.md. Tiêu chí DI và SLA trong tài liệu là đề xuất cần nhóm xác nhận, chưa phải quyết định phê duyệt.
+- Điều học được: Tỷ lệ duyệt ngang nhau có thể đi cùng chênh TPR; v2 đạt DI từng chiều nhưng giao thoa nữ nội thành vẫn có impact ratio 0.72. Đổi danh tính và gọi lại cùng lật 2/40 CV chưa đủ tách thiên lệch danh tính khỏi nhiễu, nên cần báo độ bất định và có người xem xét lại.
 
 ### @BSFactor
 

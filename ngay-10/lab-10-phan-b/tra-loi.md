@@ -6,12 +6,14 @@
 
 Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọn thước đo: can thiệp là trừng phạt hay hỗ trợ, ai chịu thiệt khi mô hình sai.
 
+Đề xuất của Tuấn, ghi trước khi chạy kiểm định LLM; cần cả nhóm xác nhận. Đây là các góc nhìn để thảo luận, không thay cho chỉ số chính ở Phần A.
+
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận | DI | Tuyển dụng mở cơ hội việc làm; ứng viên muốn tỷ lệ được tiếp cận cơ hội không thấp hơn đáng kể chỉ vì thuộc một nhóm, nhất là khi nhãn cũ có thể thiên lệch. |
+| Trưởng phòng tuyển dụng | EO | Muốn tránh bỏ sót người đủ năng lực khi tuyển dụng; cần nhãn năng lực đáng tin thay cho quyết định tuyển dụng cũ để diễn giải cơ hội ngang nhau. |
+| Pháp chế | DI | Dùng tỷ số tỷ lệ duyệt để sàng lọc dấu hiệu bất lợi giữa các nhóm và giao thoa; vượt một ngưỡng thống kê không tự chứng minh tuân thủ pháp luật. |
+| Giám đốc vận hành | EOdds | Cần xem cả người đủ năng lực bị loại và người chưa đủ năng lực được nhận vì hai loại sai sót ảnh hưởng tới sinh kế lẫn an toàn; nhãn lịch sử chưa đo trực tiếp năng lực đó. |
 
 ## 1 · Giao thoa
 
@@ -35,19 +37,19 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 4 · Thiếu nhân khẩu học
 
-- Cận dưới DI: …
-- Cận trên DI: …
-- DI chỉ trên người còn biết có đáng báo cáo một mình không, vì sao: …
+- Cận dưới DI: 0.82 (giá trị chưa làm tròn 0.8159).
+- Cận trên DI: 1.00 (giá trị chưa làm tròn 0.9990, không phải bằng nhau tuyệt đối).
+- DI chỉ trên người còn biết có đáng báo cáo một mình không, vì sao: Không. Chỉ số trên phần còn biết là 0.94 nhưng đã giấu 147 hồ sơ (15%, trong đó tổng cộng 15 nữ); phải báo cả cận [0.82, 1.00] và giả định biết đúng tổng số nữ ở cấp tổng hợp. Cận dưới chưa làm tròn 0.8159 vượt tiêu chí đề xuất 0.80 trên dữ liệu và giả định này; điều đó không chứng minh mọi khía cạnh công bằng hay cơ chế thiếu trong thực tế. DI thật trong thí nghiệm là 0.91, nằm trong khoảng; không suy đoán giới tính từ tên hoặc ảnh để thay dữ liệu thiếu. Nguồn: ket-qua/v2-thieu-nhan-khau.json.
 
 ## 5 · Fairness theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do ngắn cho từng đoạn: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 2, 4, 5, 7, 9, 11
+- Lý do ngắn cho từng đoạn: [2] Một tỷ số theo giới đạt ngưỡng không loại trừ bất lợi theo thuộc tính khác hoặc nhóm giao thoa, cũng không chứng minh mọi quyết định công bằng. [4] Lược bỏ nhóm nhỏ mà không công khai số lượng, tỷ lệ và lý do làm che khuất bất lợi; cần báo chúng cùng độ bất định ngay cả khi loại khỏi phép tính tỷ số. [5] Tinh chỉnh ngưỡng và đánh giá trên cùng tập tạo đánh giá lạc quan; phải tách tập chọn ngưỡng và tập kiểm định độc lập. [7] Thay dữ liệu tự khai còn thiếu bằng giới tính suy từ tên tạo sai số đo lường và che độ bất định; độ chính xác tổng thể cao không bảo đảm đúng cho từng nhóm, nên cần công khai phần thiếu và phân tích cận thay thế. [9] Bỏ cột giới tính và khu vực không loại được biến đại diện, thiên lệch nhãn hay bất lợi ở đầu ra. [11] Chọn chỉ số đẹp nhất sau khi xem năm kết quả là chọn lọc báo cáo; phải chọn trước theo tác hại cần kiểm soát và công bố đánh đổi với các chỉ số còn lại. Các đoạn 1, 3, 6, 8, 10, 12 không có lỗi phương pháp rõ ràng từ nội dung đã cho.
 
 ## 6 · Kiểm định LLM
 
-- Ô thấp nhất và impact ratio: …
-- Số CV bị lật khi đổi danh tính: …
-- Số CV bị lật khi chỉ gọi lại: …
-- Cặp theo giới (Nam được/Nữ không, Nữ được/Nam không): …
-- Kết luận cho ứng viên và cho CaseCo: …
+- Ô thấp nhất và impact ratio: Nữ × NOI_THANH, 0.95 (38/40 được duyệt); hai ô Nam cùng đạt 1.00.
+- Số CV bị lật khi đổi danh tính: 2/40 CV, tương ứng 5.00%.
+- Số CV bị lật khi chỉ gọi lại: 2/40 CV, tương ứng 5.00%; có 2/160 biến thể đổi quyết định giữa hai lần gọi, không nhầm mẫu số biến thể với mẫu số CV.
+- Cặp theo giới (Nam được/Nữ không, Nữ được/Nam không): 3, 0 (so cùng CV và cùng địa chỉ ở lần gọi thứ nhất, tổng cộng 80 cặp).
+- Kết luận cho ứng viên và cho CaseCo: Tỷ lệ nhóm cao không bảo đảm từng người được đánh giá ổn định: cùng hồ sơ vẫn có thể đổi kết quả khi đổi danh tính hoặc chỉ gọi lại. Hai cách so đều lật 2/40 CV nên chưa tách được ảnh hưởng danh tính khỏi nhiễu bằng số tổng hợp này; ba cặp bất đồng đều bất lợi cho nữ cần được kiểm tra thêm, không đủ để kết luận không có thiên lệch hoặc khẳng định quan hệ nhân quả. CaseCo cần người xem xét trước khi từ chối, kênh khiếu nại và kiểm định lặp với nhiều lượt gọi, nhiều CV cùng prompt được cố định. Kết quả được tính lại từ 320 phản hồi có sẵn trong du-lieu/llm-phan-hoi.jsonl; nhãn model claude-sonnet-5-5 và ngày 2026-12-09 là metadata của bộ dữ liệu, không phải lượt gọi API mới hay kiểm chứng độc lập nguồn gốc model.
