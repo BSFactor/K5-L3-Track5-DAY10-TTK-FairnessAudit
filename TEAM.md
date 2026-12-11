@@ -32,8 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Nguyenvantung04
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Chốt trước chỉ số công bằng `DI >= 0.80` ở Mục 2 `ngay-10/kiem-dinh.md`, chép và rà soát toàn bộ di sản Ngày 2–9 (`so-dang-ky-ai.csv`, `chinh-sach-ai.md`, `danh-gia-tac-dong.md` cho DriverFast, `charter-v0.md` mục Ngày 2–9) cùng bản nháp `capstone/checkpoint-2.md`.
+- Điều học được: Nếu không chốt trước thước đo công bằng và tách sẵn biến nhạy cảm khỏi tập huấn luyện, mô hình rất dễ học lại thiên lệch từ nhãn cũ qua các biến đại diện như khu vực hay dòng thiết bị.
 
 ### @phamtuan2xx3-alt
 

@@ -10,9 +10,9 @@
 
 ## 2. Chỉ số công bằng
 
-- Chỉ số chính (DP, DI, EO, EODDS hoặc PP): …
-- Ngưỡng chấp nhận: …
-- Vì sao chọn chỉ số này cho DriverFast: …
+- Chỉ số chính (DP, DI, EO, EODDS hoặc PP): DI
+- Ngưỡng chấp nhận: >= 0.80
+- Vì sao chọn chỉ số này cho DriverFast: Nhãn `duyet` cũ trong dữ liệu tuyển dụng có thể đã thiên lệch sẵn với ứng viên ở tỉnh lân cận hay nhóm ít hồ sơ. Nếu chọn `EO` hay `PP` thì sẽ bị phụ thuộc vào chính nhãn cũ đó, còn `DI` so thẳng tỷ lệ được duyệt giữa nhóm thấp nhất và nhóm cao nhất nên nhìn ra chênh lệch cơ hội rõ hơn. Mức `>= 0.80` lấy theo quy tắc bốn phần năm (1978) và ngưỡng nhóm đã đặt từ Ngày 7; khi chạy vẫn sẽ xem thêm `EO` để biết mô hình có bỏ sót người đạt chuẩn không.
 
 ## 3. Giảm thiểu
 
