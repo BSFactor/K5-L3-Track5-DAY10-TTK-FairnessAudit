@@ -1,6 +1,6 @@
 # Dàn ý trình bày Checkpoint 2 · Tuấn · Nhóm TTK
 
-> Dùng số từ kết quả v1/v2 hiện có, cập nhật ngày 2026-12-11. Chưa tuyên bố Checkpoint 2 đủ bằng chứng: phần Ngày 6–9 và báo cáo Phần A do Tùng phụ trách. DI >= 0.80 là đề xuất của Tuấn, cần thống nhất trước khi nộp; không mô tả là quyết định đã chốt trước khi chạy.
+> Dùng số từ kết quả v1/v2 hiện có, cập nhật ngày 2026-12-11. DI >= 0.80 khớp mục 2 báo cáo Phần A của Tùng. Chỉ tuyên bố Checkpoint 2 đủ bằng chứng sau khi hoàn thiện các phần còn lại và kiểm tra toàn gói.
 
 ## 0:00–0:45 · Quyết định đang kiểm định
 

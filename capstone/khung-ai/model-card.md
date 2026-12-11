@@ -1,6 +1,6 @@
 # Model card · DriverFast v2
 
-> Tài liệu kiểm định phục vụ bài lab, không phải quyết định phê duyệt triển khai. Tuấn biên soạn từ kết quả v2 của nhóm; tiêu chí công bằng dưới đây là đề xuất cần thống nhất với báo cáo Phần A của Tùng.
+> Tài liệu kiểm định phục vụ bài lab, không phải quyết định phê duyệt triển khai. Tuấn biên soạn từ kết quả v2 của nhóm; tiêu chí DI >= 0.80 khớp mục 2 báo cáo Phần A của Tùng.
 > Số liệu lấy từ `ket-qua/v2-mo-hinh.json` và `ket-qua/v2-cong-bang.md`. Chạy `python3 scripts/kiem_model_card.py`.
 
 ## 1. Chi tiết mô hình
@@ -21,7 +21,7 @@
 
 ## 4. Chỉ số
 
-- Chỉ số hiệu năng và chỉ số công bằng chính, ngưỡng chấp nhận: Độ chính xác ngoài fold 0.6919; tỷ lệ duyệt chung 0.5496 (977 hồ sơ). Tuấn đề xuất DI >= 0.80 theo từng thuộc tính làm tiêu chí sàng lọc chính vì tuyển dụng tác động đến cơ hội việc làm và DI không phụ thuộc nhãn quyết định cũ có thể thiên lệch. Đây là đề xuất tại thời điểm lập tài liệu sau khi đã có kết quả, không tuyên bố nhóm đã chọn trước; Tùng cần xác nhận hoặc đồng bộ với mục 2 ngay-10/kiem-dinh.md trước khi chốt bài. Ngưỡng này không chứng minh tuân thủ pháp luật, không bảo đảm chất lượng từng quyết định và khác với ngưỡng duyệt hồ sơ 0.50.
+- Chỉ số hiệu năng và chỉ số công bằng chính, ngưỡng chấp nhận: Độ chính xác ngoài fold 0.6919; tỷ lệ duyệt chung 0.5496 (977 hồ sơ). Chỉ số chính DI >= 0.80 theo từng thuộc tính, đồng bộ với mục 2 ngay-10/kiem-dinh.md: tuyển dụng tác động đến cơ hội việc làm và DI không phụ thuộc nhãn quyết định cũ có thể thiên lệch. Ngưỡng này không chứng minh tuân thủ pháp luật, không bảo đảm chất lượng từng quyết định và khác với ngưỡng duyệt hồ sơ 0.50.
 - Báo đồng thời DP, EO, EODDS, PP và n để nhìn thấy đánh đổi. Hiệu năng và TPR/FPR/PPV đều so với nhãn tuyển dụng cũ, chưa phải năng lực hay an toàn thật.
 
 ## 5. Dữ liệu đánh giá
@@ -63,7 +63,7 @@ DI của ba thuộc tính đạt tiêu chí đề xuất 0.80 trên mẫu này; 
 
 ## 9. Khuyến cáo và giới hạn
 
-- Chưa đủ bằng chứng để đề nghị triển khai tự động: đạt DI trên mẫu không giải quyết chênh TPR, PPV, nhãn thiên lệch hoặc đại diện nhóm nhỏ. Cần Tùng chốt báo cáo Phần A và đồng bộ tiêu chí ở mục 4 trước khi nộp; không diễn giải checker hình thức đạt như phê duyệt sử dụng.
+- Chưa đủ bằng chứng để đề nghị triển khai tự động: đạt DI trên mẫu không giải quyết chênh TPR, PPV, nhãn thiên lệch hoặc đại diện nhóm nhỏ. Cần hoàn thiện báo cáo Phần A và các điều kiện trình Ủy ban trước khi nộp; không diễn giải checker hình thức đạt như phê duyệt sử dụng.
 - Đề xuất cho chủ hệ thống: nhân viên duyệt cuối, kiểm định độc lập trước phát hành và khi thay đổi dữ liệu/đầu vào/ngưỡng, rà nhãn bằng tiêu chí năng lực có kiểm chứng, tạo kênh sửa dữ liệu và xem xét lại.
 - Mô hình dùng toàn bộ dữ liệu để giải thích có thể cho quyết định khác mô hình từng fold; cần ghi rõ mô hình nào được giải thích. Phản thực là thay đổi trong mô hình, không cam kết ứng viên sẽ được tuyển và không cho phép sửa lịch sử vi phạm sai sự thật.
 - Bộ dữ liệu nhỏ, giả lập, chưa chứng minh hiệu quả trên hồ sơ mới. Bất kỳ chính sách dùng thuộc tính nhóm khi ra quyết định đều cần đánh giá riêng trước khi áp dụng; tài liệu này không xác nhận tuân thủ pháp luật.
